@@ -1,0 +1,27 @@
+p{
+    text-align: center;
+    font-size: 50px;
+}
+
+table{
+    border-collapse: collapse;
+    padding: 10px;
+}
+td, th{
+    border: 1px solid black;
+}
+
+th{
+    background-color: lightgreen;
+}
+
+td{
+    background-color:grey;
+}
+
+table{
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+
+}
